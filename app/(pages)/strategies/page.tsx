@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: '/images/real-estate-strategies.jpg',
+        url: '/opengraph-image',
         alt: 'Real Estate Strategies and Techniques',
         width: 1200,
         height: 630,

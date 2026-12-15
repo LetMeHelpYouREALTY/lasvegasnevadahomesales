@@ -40,7 +40,7 @@ export const metadata: Metadata = {
       {
         width: 1200,
         height: 630,
-        url: '/images/las-vegas-real-estate-market.jpg',
+        url: '/opengraph-image',
         alt: 'Las Vegas Real Estate Market Overview',
       },
     ],
