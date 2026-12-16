@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy | Las Vegas Nevada Home Sales',
+  title: 'Privacy Policy',
   description:
     'How Las Vegas Nevada Home Sales collects, uses and protects the information you share on this website.',
   alternates: {
@@ -13,7 +13,7 @@ const EFFECTIVE_DATE = 'December 16, 2026';
 
 export default function PrivacyPolicyPage() {
   return (
-    <main className="bg-white">
+    <div className="bg-white">
       <section className="mx-auto max-w-3xl px-4 py-16 text-gray-800">
         <h1 className="mb-2 text-4xl font-bold text-gray-900">Privacy Policy</h1>
         <p className="mb-10 text-sm text-gray-500">Effective {EFFECTIVE_DATE}</p>
@@ -148,6 +148,6 @@ export default function PrivacyPolicyPage() {
           </section>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'Terms of Use | Las Vegas Nevada Home Sales',
+  title: 'Terms of Use',
   description: 'The terms for using the Las Vegas Nevada Home Sales website.',
   alternates: {
     canonical: 'https://lasvegasnevadahomesales.com/terms-of-use',
@@ -13,7 +13,7 @@ const EFFECTIVE_DATE = 'December 16, 2026';
 
 export default function TermsOfUsePage() {
   return (
-    <main className="bg-white">
+    <div className="bg-white">
       <section className="mx-auto max-w-3xl px-4 py-16 text-gray-800">
         <h1 className="mb-2 text-4xl font-bold text-gray-900">Terms of Use</h1>
         <p className="mb-10 text-sm text-gray-500">Effective {EFFECTIVE_DATE}</p>
@@ -106,6 +106,6 @@ export default function TermsOfUsePage() {
           </section>
         </div>
       </section>
-    </main>
+    </div>
   );
 }
