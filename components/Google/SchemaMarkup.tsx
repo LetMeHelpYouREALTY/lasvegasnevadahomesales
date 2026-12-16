@@ -34,7 +34,7 @@ interface SchemaMarkupProps {
 
 export function SchemaMarkup({
   agentName = 'Dr. Jan Duffy',
-  agentImage = 'https://lasvegasnevadahomesales.com/dr-jan-duffy-photo.jpg',
+  agentImage = 'https://lasvegasnevadahomesales.com/images/dr-jan-duffy-headshot.jpg',
   phone = '(702) 500-1981',
   email = 'drjanduffy@lasvegasnevadahomesales.com',
   address = {

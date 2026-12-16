@@ -62,11 +62,14 @@ export default function ContactPage() {
         <div className="mx-auto max-w-7xl px-4">
           <div className="grid grid-cols-1 gap-12 lg:grid-cols-2">
             {/* Contact Form */}
-            <div>
+            <div id="contact-form" className="scroll-mt-24">
               <LeadCaptureForm
                 title="Send Us a Message"
                 subtitle="Get in touch with our Las Vegas real estate experts"
                 source="contact-form"
+                submitLabel="Send Message"
+                successMessage="Thank you. Your message went straight to Dr. Jan Duffy, and she will reply by phone, text or email."
+                nextStepNote="What happens next: your message goes straight to Dr. Jan Duffy, who will reply by phone, text or email. There's no cost and no obligation."
                 showPhone={true}
                 showBudget={true}
                 showTimeline={true}
@@ -87,10 +90,10 @@ export default function ContactPage() {
                         <p className="text-gray-600">(702) 500-1981</p>
                         <p className="text-sm text-gray-500">Mon-Fri 9AM-6PM, Sat 10AM-4PM</p>
                         <Button
-                          href="http://drjanduffy.realscout.com/onboarding"
+                          href="tel:+17025001981"
                           className="mt-2 text-sm text-indigo-600 hover:text-indigo-800"
                         >
-                          Schedule a Call
+                          Call or Text Now
                         </Button>
                       </div>
                     </div>
@@ -101,7 +104,7 @@ export default function ContactPage() {
                         <p className="text-gray-600">info@lasvegasnevadahomesales.com</p>
                         <p className="text-sm text-gray-500">We respond within 24 hours</p>
                         <Button
-                          href="http://drjanduffy.realscout.com/onboarding"
+                          href="#contact-form"
                           className="mt-2 text-sm text-indigo-600 hover:text-indigo-800"
                         >
                           Send Message
@@ -113,11 +116,12 @@ export default function ContactPage() {
                       <div>
                         <p className="font-semibold text-gray-900">Office</p>
                         <p className="text-gray-600">
-                          1234 Las Vegas Blvd
+                          Berkshire Hathaway HomeServices Nevada Properties
                           <br />
-                          Las Vegas, NV 89101
+                          8850 W. Sunset Rd, Suite 200
+                          <br />
+                          Las Vegas, NV 89148
                         </p>
-                        <p className="text-sm text-gray-500">Free parking available</p>
                       </div>
                     </div>
                   </div>
@@ -127,7 +131,7 @@ export default function ContactPage() {
                   <h3 className="mb-4 text-xl font-semibold text-gray-900">Quick Actions</h3>
                   <div className="space-y-3">
                     <Button
-                      href="http://drjanduffy.realscout.com/onboarding"
+                      href="/home-valuation"
                       className="w-full justify-start bg-gray-100 text-gray-900 hover:bg-gray-200"
                     >
                       🏠 Get Home Valuation
@@ -146,7 +150,7 @@ export default function ContactPage() {
                       📊 View Market Reports
                     </Button>
                     <Button
-                      href="http://drjanduffy.realscout.com/onboarding"
+                      href="/neighborhoods"
                       className="w-full justify-start bg-gray-100 text-gray-900 hover:bg-gray-200"
                     >
                       🏘️ Explore Neighborhoods
@@ -155,39 +159,26 @@ export default function ContactPage() {
                 </div>
 
                 <div>
-                  <h3 className="mb-4 text-xl font-semibold text-gray-900">Our Team</h3>
-                  <div className="space-y-4">
-                    <div className="rounded-lg bg-gray-50 p-4">
-                      <p className="font-semibold text-gray-900">Sarah Johnson</p>
-                      <p className="text-sm text-gray-600">Lead Real Estate Agent</p>
-                      <p className="text-xs text-gray-500">15+ years experience in Las Vegas</p>
+                  <h3 className="mb-4 text-xl font-semibold text-gray-900">Your Agent</h3>
+                  <div className="flex items-center gap-4 rounded-lg bg-gray-50 p-4">
+                    <img
+                      src="/images/dr-jan-duffy-headshot.jpg"
+                      alt="Dr. Jan Duffy, Las Vegas real estate agent"
+                      width={96}
+                      height={96}
+                      className="h-24 w-24 flex-shrink-0 rounded-full"
+                    />
+                    <div>
+                      <p className="font-semibold text-gray-900">Dr. Jan Duffy, REALTOR®</p>
+                      <p className="text-sm text-gray-600">
+                        Berkshire Hathaway HomeServices Nevada Properties
+                      </p>
+                      <p className="text-xs text-gray-500">NV License S.0197614.LLC</p>
                       <Button
-                        href="http://drjanduffy.realscout.com/onboarding"
+                        href="#contact-form"
                         className="mt-2 text-xs text-indigo-600 hover:text-indigo-800"
                       >
-                        Contact Sarah
-                      </Button>
-                    </div>
-                    <div className="rounded-lg bg-gray-50 p-4">
-                      <p className="font-semibold text-gray-900">Mike Rodriguez</p>
-                      <p className="text-sm text-gray-600">Investment Specialist</p>
-                      <p className="text-xs text-gray-500">Expert in investment properties</p>
-                      <Button
-                        href="http://drjanduffy.realscout.com/onboarding"
-                        className="mt-2 text-xs text-indigo-600 hover:text-indigo-800"
-                      >
-                        Contact Mike
-                      </Button>
-                    </div>
-                    <div className="rounded-lg bg-gray-50 p-4">
-                      <p className="font-semibold text-gray-900">Lisa Chen</p>
-                      <p className="text-sm text-gray-600">Luxury Home Specialist</p>
-                      <p className="text-xs text-gray-500">Summerlin & Henderson expert</p>
-                      <Button
-                        href="http://drjanduffy.realscout.com/onboarding"
-                        className="mt-2 text-xs text-indigo-600 hover:text-indigo-800"
-                      >
-                        Contact Lisa
+                        Send Dr. Jan a Message
                       </Button>
                     </div>
                   </div>

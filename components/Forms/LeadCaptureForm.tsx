@@ -16,6 +16,9 @@ interface LeadCaptureFormProps {
   showBudget?: boolean;
   showTimeline?: boolean;
   source?: string;
+  submitLabel?: string;
+  successMessage?: string;
+  nextStepNote?: string;
 }
 
 interface LeadData {
@@ -38,6 +41,9 @@ export function LeadCaptureForm({
   showBudget = true,
   showTimeline = true,
   source = 'lead-capture-form',
+  submitLabel = 'Get Free Valuation',
+  successMessage = "We've received your request. Our team will contact you within 24 hours with your personalized home valuation.",
+  nextStepNote,
 }: LeadCaptureFormProps) {
   const [formData, setFormData] = useState<LeadData>({
     firstName: '',
@@ -204,10 +210,7 @@ export function LeadCaptureForm({
         <CardContent className="p-6 text-center">
           <div className="text-green-600 text-4xl mb-4">✓</div>
           <CardTitle className="text-xl text-green-800 mb-2">Thank You!</CardTitle>
-          <CardDescription className="text-green-700">
-            We've received your request. Our team will contact you within 24 hours with your
-            personalized home valuation.
-          </CardDescription>
+          <CardDescription className="text-green-700">{successMessage}</CardDescription>
         </CardContent>
       </Card>
     );
@@ -362,8 +365,12 @@ export function LeadCaptureForm({
           size="lg"
           className="w-full"
         >
-          {isSubmitting ? 'Submitting...' : 'Get Free Valuation'}
+          {isSubmitting ? 'Submitting...' : submitLabel}
         </Button>
+
+        {nextStepNote && (
+          <p className="text-sm text-gray-700 text-center">{nextStepNote}</p>
+        )}
 
         <p className="text-xs text-gray-500 text-center">
           By sending this form, you agree that Dr. Jan Duffy of Berkshire Hathaway HomeServices
