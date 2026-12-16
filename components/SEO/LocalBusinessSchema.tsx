@@ -7,10 +7,10 @@ interface LocalBusinessSchemaProps {
   telephone?: string;
   email?: string;
   address?: {
-    streetAddress: string;
+    streetAddress?: string;
     addressLocality: string;
     addressRegion: string;
-    postalCode: string;
+    postalCode?: string;
     addressCountry: string;
   };
   geo?: {
