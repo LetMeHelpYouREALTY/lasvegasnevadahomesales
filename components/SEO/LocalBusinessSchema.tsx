@@ -52,10 +52,10 @@ export default function LocalBusinessSchema({
   telephone = '+1-702-500-1981',
   email = 'info@lasvegasnevadahomesales.com',
   address = {
-    streetAddress: '123 Las Vegas Blvd',
+    streetAddress: '8850 W. Sunset Rd, Suite 200',
     addressLocality: 'Las Vegas',
     addressRegion: 'NV',
-    postalCode: '89101',
+    postalCode: '89148',
     addressCountry: 'US',
   },
   geo = {
