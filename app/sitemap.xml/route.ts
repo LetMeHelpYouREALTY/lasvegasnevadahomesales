@@ -57,6 +57,16 @@ function generateSitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'weekly',
       priority: 0.6,
     },
+    {
+      url: `${baseUrl}/privacy-policy`,
+      changeFrequency: 'yearly',
+      priority: 0.2,
+    },
+    {
+      url: `${baseUrl}/terms-of-use`,
+      changeFrequency: 'yearly',
+      priority: 0.2,
+    },
     
     // Neighborhoods
     {

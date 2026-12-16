@@ -366,8 +366,14 @@ export function LeadCaptureForm({
         </Button>
 
         <p className="text-xs text-gray-500 text-center">
-          By submitting this form, you agree to receive communications from Las Vegas Nevada Home
-          Sales. We respect your privacy and will never share your information.
+          By sending this form, you agree that Dr. Jan Duffy of Berkshire Hathaway HomeServices
+          Nevada Properties may contact you by phone, text or email about your request. Some
+          messages may be automated. You don&apos;t have to agree to buy or sell a home. Reply STOP
+          to stop texts. Message and data rates may apply. See our{' '}
+          <a href="/privacy-policy" className="underline hover:text-gray-700">
+            Privacy Policy
+          </a>
+          .
         </p>
         </Form>
       </CardContent>

@@ -214,16 +214,16 @@ export function Footer({ className = '' }: FooterProps) {
             {/* Legal Links */}
             <div className="flex flex-wrap justify-center space-x-6 text-sm">
               <a
-                href="http://drjanduffy.realscout.com/onboarding"
+                href="/privacy-policy"
                 className="text-gray-400 hover:text-white transition-colors"
               >
                 Privacy Policy
               </a>
               <a
-                href="http://drjanduffy.realscout.com/onboarding"
+                href="/terms-of-use"
                 className="text-gray-400 hover:text-white transition-colors"
               >
-                Terms of Service
+                Terms of Use
               </a>
               <a href="/sitemap.xml" className="text-gray-400 hover:text-white transition-colors">
                 Sitemap
