@@ -118,9 +118,7 @@ export default function ContactPage() {
                         <p className="text-gray-600">
                           Berkshire Hathaway HomeServices Nevada Properties
                           <br />
-                          8850 W. Sunset Rd, Suite 200
-                          <br />
-                          Las Vegas, NV 89148
+                          Nevada License S.0197614.LLC
                         </p>
                       </div>
                     </div>

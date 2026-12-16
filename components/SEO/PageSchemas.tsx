@@ -14,10 +14,8 @@ export function HomepageSchema() {
     email: 'info@lasvegasnevadahomesales.com',
     address: {
       '@type': 'PostalAddress',
-      streetAddress: '8850 W. Sunset Rd, Suite 200',
       addressLocality: 'Las Vegas',
       addressRegion: 'NV',
-      postalCode: '89148',
       addressCountry: 'US',
     },
     geo: {
@@ -353,10 +351,8 @@ export function ContactPageSchema() {
       email: 'info@lasvegasnevadahomesales.com',
       address: {
         '@type': 'PostalAddress',
-        streetAddress: '8850 W. Sunset Rd, Suite 200',
         addressLocality: 'Las Vegas',
         addressRegion: 'NV',
-        postalCode: '89148',
         addressCountry: 'US',
       },
       openingHours: ['Mo-Fr 09:00-18:00', 'Sa 09:00-17:00', 'Su 10:00-16:00'],

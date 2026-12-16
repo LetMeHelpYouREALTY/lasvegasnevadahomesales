@@ -23,8 +23,7 @@ export default function TermsOfUsePage() {
             <h2 className="mb-3 text-2xl font-semibold text-gray-900">About this site</h2>
             <p>
               This website is run by Dr. Jan Duffy, a licensed real estate agent with Berkshire
-              Hathaway HomeServices Nevada Properties (Nevada license S.0197614.LLC), 8850 W. Sunset
-              Rd, Suite 200, Las Vegas, NV 89148. By using the site, you agree to these terms.
+              Hathaway HomeServices Nevada Properties (Nevada license S.0197614.LLC). By using the site, you agree to these terms.
             </p>
           </section>
 

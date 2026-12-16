@@ -23,8 +23,7 @@ export default function PrivacyPolicyPage() {
             <h2 className="mb-3 text-2xl font-semibold text-gray-900">Who we are</h2>
             <p>
               This website is run by Dr. Jan Duffy, a licensed real estate agent with Berkshire
-              Hathaway HomeServices Nevada Properties (Nevada license S.0197614.LLC), 8850 W. Sunset
-              Rd, Suite 200, Las Vegas, NV 89148. When this policy says &quot;we&quot; or
+              Hathaway HomeServices Nevada Properties (Nevada license S.0197614.LLC). When this policy says &quot;we&quot; or
               &quot;us&quot;, it means Dr. Jan Duffy and her team.
             </p>
           </section>
